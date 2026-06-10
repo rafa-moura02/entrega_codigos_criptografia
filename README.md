@@ -1,1 +1,0 @@
-# entrega_criptografia_seguranca
